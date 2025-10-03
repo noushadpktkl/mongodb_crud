@@ -68,9 +68,6 @@ class _MyHomePageState extends State<MyHomePage> {
   void handleMenuClick(BuildContext context, MenuOption menuItem, Dog item,) {
     switch (menuItem) {
       case MenuOption.edit:
-
-
-
         break;
       case MenuOption.delete:
 
